@@ -41,7 +41,7 @@ class TestWorkflowGraph:
 
     def test_mock_market_analysis_returns_next_phase(self):
         from src.workflow.phases.market_analysis import run_market_analysis
-        result = run_market_analysis({"current_phase": "market_analysis"})
+        result = run_market_analysis({"current_phase": "market_analysis"}, workspace=None)
         assert result["current_phase"] == PhaseName.PROJECT_APPROVAL.value
 
     def test_mock_project_approval_returns_next_phase(self):
@@ -51,7 +51,7 @@ class TestWorkflowGraph:
 
     def test_mock_product_spec_returns_next_phase(self):
         from src.workflow.phases.product_spec import run_product_spec
-        result = run_product_spec({"current_phase": "product_spec"})
+        result = run_product_spec({"current_phase": "product_spec"}, workspace=None)
         assert result["current_phase"] == PhaseName.DEVELOPMENT.value
 
     def test_mock_development_returns_next_phase(self):

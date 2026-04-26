@@ -17,12 +17,12 @@
 
 | Story ID | Name | Status |
 |----------|------|--------|
-| US-M2-01 | OpenCode 运行时适配器 | Backlog |
-| US-M2-02 | 模型路由策略 | Backlog |
-| US-M2-03 | Artifact Schema 定义与校验 | Backlog |
-| US-M2-04 | 市场分析阶段 | Backlog |
-| US-M2-05 | 立项审批阶段 | Backlog |
-| US-M2-06 | 产品规格生成阶段 | Backlog |
+| US-M2-01 | OpenCode 运行时适配器 | Done |
+| US-M2-02 | 模型路由策略 | Done |
+| US-M2-03 | Artifact Schema 定义与校验 | Done |
+| US-M2-04 | 市场分析阶段 | Done |
+| US-M2-05 | 立项审批阶段 | Done |
+| US-M2-06 | 产品规格生成阶段 | Done |
 
 ## M3: Dev & Test Loop
 
