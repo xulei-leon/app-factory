@@ -28,12 +28,12 @@
 
 | Story ID | Name | Status |
 |----------|------|--------|
-| US-M3-01 | 开发阶段 | Backlog |
-| US-M3-02 | 测试阶段 | Backlog |
-| US-M3-03 | 开发-测试回流机制 | Backlog |
-| US-M3-04 | 手动重试阶段 | Backlog |
-| US-M3-05 | 日志记录与可观测性 | Backlog |
-| US-M3-06 | 输出校验与错误处理 | Backlog |
+| US-M3-01 | 开发阶段 | Done |
+| US-M3-02 | 测试阶段 | Done |
+| US-M3-03 | 开发-测试回流机制 | Done |
+| US-M3-04 | 手动重试阶段 | Done |
+| US-M3-05 | 日志记录与可观测性 | Done |
+| US-M3-06 | 输出校验与错误处理 | Done |
 
 ## M4: Release Gate
 
