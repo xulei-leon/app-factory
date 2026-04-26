@@ -67,8 +67,10 @@ CLI Layer
 
 ## Current Status
 
-- **M1 Workflow Skeleton**: ✅ Complete (98 tests passing)
-- **M2 Agent Integration**: 🔜 Not started
+- **M1 Workflow Skeleton**: ✅ Complete
+- **M2 Agent Integration**: ✅ Complete
+- **M3 Dev & Test Loop**: ✅ Complete
+- **M4 Release Gate**: ✅ Complete (206 tests)
 - Story tracking: `.ai/story-tracking.md`
 
 ## Safety

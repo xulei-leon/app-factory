@@ -346,6 +346,13 @@ def cmd_override(args) -> None:
 
     artifact_store = ArtifactStore(workspace)
     info = artifact_store.save(phase_name, data)
+
+    from src.domain.schemas_artifacts import validate_artifact
+    missing = validate_artifact(phase_name, data)
+    if missing:
+        print(f"Warning: Artifact missing required fields: {', '.join(missing)}")
+        print("The artifact has been saved, but may not be valid for downstream phases.")
+
     existing_version = 0
     for a in state.artifacts:
         if a.name == phase_name:

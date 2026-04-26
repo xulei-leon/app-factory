@@ -39,8 +39,8 @@
 
 | Story ID | Name | Status |
 |----------|------|--------|
-| US-M4-01 | 发布审批阶段 | Backlog |
-| US-M4-02 | 风险摘要生成 | Backlog |
-| US-M4-03 | 人工覆盖阶段结果 | Backlog |
-| US-M4-04 | 端到端流程验证 | Backlog |
-| US-M4-05 | MVP 文档与交付 | Backlog |
+| US-M4-01 | 发布审批阶段 | Done |
+| US-M4-02 | 风险摘要生成 | Done |
+| US-M4-03 | 人工覆盖阶段结果 | Done |
+| US-M4-04 | 端到端流程验证 | Done |
+| US-M4-05 | MVP 文档与交付 | Done |

@@ -73,10 +73,14 @@ idea → market_analysis → project_approval (interrupt)
   → release_approval (interrupt) → done
 ```
 
-| 阶段 | 说明 | M1 状态 |
-|------|------|---------|
-| market_analysis | 市场分析 | Mock |
-| project_approval | 立项审批（人工中断点）| Mock |
+| 阶段 | 说明 | 状态 |
+|------|------|------|
+| market_analysis | 市场分析 | ✅ Agent |
+| project_approval | 立项审批（人工中断点）| ✅ Interrupt |
+| product_spec | 产品规格生成 | ✅ Agent |
+| development | 代码开发 | ✅ Agent |
+| testing | 自动测试 | ✅ Agent + Loopback |
+| release_approval | 发布审批（人工中断点）| ✅ Interrupt |
 | product_spec | 产品规格生成 | Mock |
 | development | 代码开发 | Mock |
 | testing | 自动测试 | Mock |
@@ -86,10 +90,10 @@ idea → market_analysis → project_approval (interrupt)
 
 | 里程碑 | 名称 | 状态 |
 |--------|------|------|
-| M1 | Workflow Skeleton | ✅ Done (98 tests) |
-| M2 | Agent Integration | 🔜 Backlog |
-| M3 | Dev & Test Loop | 🔜 Backlog |
-| M4 | Release Gate | 🔜 Backlog |
+| M1 | Workflow Skeleton | ✅ Done |
+| M2 | Agent Integration | ✅ Done |
+| M3 | Dev & Test Loop | ✅ Done |
+| M4 | Release Gate | ✅ Done (206 tests) |
 
 ## 技术栈
 
